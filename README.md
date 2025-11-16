@@ -1,4 +1,4 @@
-# Lumibyte Server
+# Simplified Chat Application Server
 
 A Node.js/Express backend API server for the Lumibyte chat application, providing session management and mock AI responses.
 
